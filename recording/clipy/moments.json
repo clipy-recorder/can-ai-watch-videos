@@ -1,0 +1,82 @@
+[
+  {
+    "timestamp_ms": 21867,
+    "frame_at_ms": 21867,
+    "reason": "Clicks here, while saying: \"So this one should be the dark one and that one light.\"",
+    "source": "click",
+    "x": 0.2398,
+    "y": 0.3264
+  },
+  {
+    "timestamp_ms": 42639,
+    "frame_at_ms": 42639,
+    "reason": "Clicks here, while saying: \"This out\"",
+    "source": "click",
+    "x": 0.4984,
+    "y": 0.5347
+  },
+  {
+    "timestamp_ms": 52391,
+    "frame_at_ms": 52391,
+    "reason": "Clicks here (no narration at this moment)",
+    "source": "click",
+    "x": 0.6445,
+    "y": 0.0458
+  },
+  {
+    "timestamp_ms": 76333,
+    "frame_at_ms": 76333,
+    "reason": "Clicks here, while saying: \"twelve fifty now\"",
+    "source": "click",
+    "x": 0.8461,
+    "y": 0.3347
+  },
+  {
+    "timestamp_ms": 88357,
+    "frame_at_ms": 88357,
+    "reason": "Clicks here, while saying: \"And take this and put it here in front of this.\"",
+    "source": "click",
+    "x": 0.6156,
+    "y": 0.5986
+  },
+  {
+    "timestamp_ms": 89972,
+    "frame_at_ms": 89972,
+    "reason": "Clicks here, while saying: \"And take this and put it here in front of this.\"",
+    "source": "click",
+    "x": 0.6211,
+    "y": 0.3389
+  },
+  {
+    "timestamp_ms": 109995,
+    "frame_at_ms": 109995,
+    "reason": "Clicks here, while saying: \"Yeah, that's fine.\"",
+    "source": "click",
+    "x": 0.7102,
+    "y": 0.0486
+  },
+  {
+    "timestamp_ms": 117868,
+    "frame_at_ms": 117868,
+    "reason": "Clicks here (no narration at this moment)",
+    "source": "click",
+    "x": 0.1977,
+    "y": 0.2653
+  },
+  {
+    "timestamp_ms": 252327,
+    "frame_at_ms": 254327,
+    "reason": "Rests the pointer here for 4.2s, while saying: \"This should go up here.\"",
+    "source": "hover",
+    "x": 0.207,
+    "y": 0.4097
+  },
+  {
+    "timestamp_ms": 263383,
+    "frame_at_ms": 265383,
+    "reason": "Rests the pointer here for 4.0s, while saying: \"This should go up here. Closed on this one too from next month.\"",
+    "source": "hover",
+    "x": 0.5789,
+    "y": 0.2764
+  }
+]

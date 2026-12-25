@@ -1,0 +1,77 @@
+"""What the reviewer does and says. Most of it is silent, and the remarks are short, like a real person's.
+
+Each line is (what is said, or "", what is done, seconds of quiet afterwards).
+("move", id) puts the pointer on something. ("click", id) moves there and clicks.
+("@0.5", action) runs halfway through the remark.
+"""
+M, C = lambda i: ("move", i), lambda i: ("click", i)
+
+LINES = [
+    ("Okay, so, a few things on the new site.", [M("hero")], 5),
+    ("", [M("intro")], 6),
+    ("", [M("btn-book")], 3),
+    ("So this one should be the dark one.", [C("btn-menu")], 3),
+    ("And that one light.", [M("btn-book")], 5),
+    ("", [M("c-bread")], 5),
+    ("", [M("c-music")], 4),
+    ("This, out.", [C("c-dogs")], 4),
+    ("", [M("foot")], 5),
+    ("", [C("nav-menu")], 7),
+    ("", [M("d-porridge")], 3),
+    ("", [M("d-eggs")], 3),
+    ("", [M("d-crab")], 5),
+    ("Hmm.", [M("d-soup")], 3),
+    ("Twelve fifty now.", [C("d-soup")], 6),
+    ("", [M("d-salad")], 4),
+    ("And, take this, and put it here, in front of this.", [("@0.2", C("d-tart")), ("@0.75", C("d-pancakes"))], 6),
+    ("", [M("d-cake")], 4),
+    ("Yeah, that's fine.", [M("m-note")], 4),
+    ("", [C("nav-booking")], 6),
+    ("", [C("f-name")], 3),
+    ("", [C("f-email")], 4),
+    ("Don't make people fill this in. Leave it there, though.", [C("f-phone")], 5),
+    ("", [M("f-guests")], 3),
+    ("", [M("f-time")], 5),
+    ("And give them a hint in here. Allergies, a high chair, that kind of thing.", [C("f-notes")], 5),
+    ("", [M("b-send")], 6),
+    ("", [C("nav-events")], 6),
+    ("", [M("e-jazz")], 3),
+    ("", [M("e-bread")], 5),
+    ("This is cancelled.", [C("e-paint")], 2),
+    ("Oh, no, wait. Not that. This.", [("@0.6", C("e-wine"))], 6),
+    ("And here, seven thirty.", [C("e-quiz")], 7),
+    ("", [C("nav-gifts")], 7),
+    ("", [M("g-25")], 3),
+    ("", [M("g-50")], 5),
+    ("Use this picture.", [C("g-25")], 1.5),
+    ("On here.", [C("g-100")], 6),
+    ("Hide this for now. I'll want it back in spring.", [C("g-200")], 6),
+    ("", [M("g-intro")], 5),
+    ("", [C("nav-contact")], 6),
+    ("", [M("k-address")], 4),
+    ("", [M("k-bus")], 4),
+    ("This should go up here.", [C("k-phone"), ("@0.7", M("k-address"))], 6),
+    ("", [M("h-monday")], 4),
+    ("Closed on this one too, from next month.", [C("h-tuesday")], 5),
+    ("", [M("h-friday")], 4),
+    ("", [M("h-sunday")], 5),
+    ("", [C("nav-events")], 6),
+    ("", [C("nav-home")], 6),
+    ("Yeah. Good. That's it.", [M("hero")], 3),
+]
+
+# Twelve changes. "on" is the thing, "change" is what to do with it.
+CHANGES = [
+    ("The \"See the menu\" button on the home page", "Make it the dark (main) button, and \"Book a table\" the light one"),
+    ("The \"Dogs welcome\" box on the home page", "Remove it"),
+    ("Fish soup on the menu", "Change the price to $12.50"),
+    ("Lemon tart on the menu", "Move it to just before Pancakes"),
+    ("The Phone field on the booking page", "Make it optional, and keep it on the page"),
+    ("The Notes field on the booking page", "Add a hint, like allergies or a high chair"),
+    ("Wine tasting on the events page", "Remove it, it's cancelled. Kids' painting stays"),
+    ("Quiz night on the events page", "Change the start to 7:30 PM"),
+    ("The $100 gift card", "Replace its picture with the one on the $25 card (the seagull)"),
+    ("The $200 gift card", "Hide it for now, without deleting it"),
+    ("The phone number on the contact page", "Move it to the top of the box"),
+    ("Tuesday in the opening hours", "Change it to closed, from next month"),
+]

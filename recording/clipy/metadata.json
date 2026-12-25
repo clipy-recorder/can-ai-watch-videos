@@ -1,0 +1,33 @@
+{
+  "recording_id": "sparse",
+  "edition": "clipy-cli",
+  "mode": "local",
+  "compiler": "clipy 0.26.0 --local",
+  "mediaType": "video/mp4",
+  "title": "Screen recording",
+  "createdAt": "2026-12-25T05:30:45.644Z",
+  "createdAtMs": 1798176645644,
+  "origin": {
+    "kind": "capture",
+    "sourceName": "a virtual display"
+  },
+  "capture": {
+    "x": 0,
+    "y": 0,
+    "width": 1280,
+    "height": 720,
+    "output_width": 1280,
+    "output_height": 720
+  },
+  "duration_ms": 308300,
+  "transcription": {
+    "engine": "local:english-fast",
+    "language": "en",
+    "failed": null
+  },
+  "planner": {
+    "used": "rules",
+    "model": null,
+    "fallback": null
+  }
+}

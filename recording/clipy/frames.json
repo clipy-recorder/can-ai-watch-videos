@@ -1,0 +1,102 @@
+[
+  {
+    "timestampMs": 21867,
+    "frameAtMs": 21867,
+    "frameTimeMs": 22567,
+    "reason": "Clicks here, while saying: \"So this one should be the dark one and that one light.\"",
+    "frame": "frames/000000021867.jpg",
+    "source": "click",
+    "x": 0.2398,
+    "y": 0.3264
+  },
+  {
+    "timestampMs": 42639,
+    "frameAtMs": 42639,
+    "frameTimeMs": 43339,
+    "reason": "Clicks here, while saying: \"This out\"",
+    "frame": "frames/000000042639.jpg",
+    "source": "click",
+    "x": 0.4984,
+    "y": 0.5347
+  },
+  {
+    "timestampMs": 52391,
+    "frameAtMs": 52391,
+    "frameTimeMs": 53091,
+    "reason": "Clicks here (no narration at this moment)",
+    "frame": "frames/000000052391.jpg",
+    "source": "click",
+    "x": 0.6445,
+    "y": 0.0458
+  },
+  {
+    "timestampMs": 76333,
+    "frameAtMs": 76333,
+    "frameTimeMs": 77033,
+    "reason": "Clicks here, while saying: \"twelve fifty now\"",
+    "frame": "frames/000000076333.jpg",
+    "source": "click",
+    "x": 0.8461,
+    "y": 0.3347
+  },
+  {
+    "timestampMs": 88357,
+    "frameAtMs": 88357,
+    "frameTimeMs": 89057,
+    "reason": "Clicks here, while saying: \"And take this and put it here in front of this.\"",
+    "frame": "frames/000000088357.jpg",
+    "source": "click",
+    "x": 0.6156,
+    "y": 0.5986
+  },
+  {
+    "timestampMs": 89972,
+    "frameAtMs": 89972,
+    "frameTimeMs": 90672,
+    "reason": "Clicks here, while saying: \"And take this and put it here in front of this.\"",
+    "frame": "frames/000000089972.jpg",
+    "source": "click",
+    "x": 0.6211,
+    "y": 0.3389
+  },
+  {
+    "timestampMs": 109995,
+    "frameAtMs": 109995,
+    "frameTimeMs": 110695,
+    "reason": "Clicks here, while saying: \"Yeah, that's fine.\"",
+    "frame": "frames/000000109995.jpg",
+    "source": "click",
+    "x": 0.7102,
+    "y": 0.0486
+  },
+  {
+    "timestampMs": 117868,
+    "frameAtMs": 117868,
+    "frameTimeMs": 118568,
+    "reason": "Clicks here (no narration at this moment)",
+    "frame": "frames/000000117868.jpg",
+    "source": "click",
+    "x": 0.1977,
+    "y": 0.2653
+  },
+  {
+    "timestampMs": 252327,
+    "frameAtMs": 254327,
+    "frameTimeMs": 254327,
+    "reason": "Rests the pointer here for 4.2s, while saying: \"This should go up here.\"",
+    "frame": "frames/000000252327.jpg",
+    "source": "hover",
+    "x": 0.207,
+    "y": 0.4097
+  },
+  {
+    "timestampMs": 263383,
+    "frameAtMs": 265383,
+    "frameTimeMs": 265383,
+    "reason": "Rests the pointer here for 4.0s, while saying: \"This should go up here. Closed on this one too from next month.\"",
+    "frame": "frames/000000263383.jpg",
+    "source": "hover",
+    "x": 0.5789,
+    "y": 0.2764
+  }
+]

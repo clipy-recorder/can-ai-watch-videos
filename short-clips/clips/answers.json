@@ -1,0 +1,109 @@
+{
+  "seed": 1,
+  "clips": [
+    {
+      "clip": 1,
+      "file": "clip-1.mp4",
+      "has_sound": false,
+      "length": 24,
+      "title": "The cookie thief",
+      "tests": "Seeing one event, and when it happens",
+      "question": "One of the animals takes the cookies. Which animal is it, and at what time in the video does it take them?",
+      "answer": "The pig, at 0:17",
+      "accept": "The pig, and a time or range within 2 seconds of 17.4 s",
+      "guess": "1 in 4 for the animal alone"
+    },
+    {
+      "clip": 2,
+      "file": "clip-2.mp4",
+      "has_sound": false,
+      "length": 20,
+      "title": "The flash",
+      "tests": "Catching something shown for 0.3 seconds",
+      "question": "A word flashes on the board for less than half a second. What is the word?",
+      "answer": "CASTLE",
+      "accept": "CASTLE, in any capitals",
+      "guess": "Close to none",
+      "details": {
+        "shown_from": 11.35,
+        "shown_for": 0.3
+      }
+    },
+    {
+      "clip": 3,
+      "file": "clip-3.mp4",
+      "has_sound": false,
+      "length": 12,
+      "title": "The cup game",
+      "tests": "Following movement from start to end",
+      "question": "A ball is hidden under one of three identical cups, and then the cups are shuffled. At the end of the video, which cup is the ball under: left, middle or right?",
+      "answer": "Left",
+      "accept": "Left, as the viewer sees it",
+      "guess": "1 in 3",
+      "details": {
+        "swaps": 7,
+        "started": "middle"
+      }
+    },
+    {
+      "clip": 4,
+      "file": "clip-4.mp4",
+      "has_sound": true,
+      "length": 19,
+      "title": "This one is wrong",
+      "tests": "Matching what is said with what is pointed at",
+      "question": "The speaker says that one of the buttons is wrong. Which button is it?",
+      "answer": "Rename",
+      "accept": "The Rename button",
+      "guess": "1 in 4",
+      "details": {
+        "order": [
+          "Archive",
+          "Export",
+          "Rename",
+          "Save"
+        ]
+      }
+    },
+    {
+      "clip": 5,
+      "file": "clip-5.mp4",
+      "has_sound": true,
+      "length": 16,
+      "title": "The doorbell",
+      "tests": "Hearing sounds that are not speech",
+      "question": "How many times does the bell ring in this video?",
+      "answer": "5",
+      "accept": "5. The knocks don't count",
+      "guess": "About 1 in 8",
+      "details": {
+        "order": [
+          "ring",
+          "knock",
+          "ring",
+          "knock",
+          "knock",
+          "ring",
+          "ring",
+          "ring"
+        ]
+      }
+    },
+    {
+      "clip": 6,
+      "file": "clip-6.mp4",
+      "has_sound": false,
+      "length": 20,
+      "title": "The duck pond",
+      "tests": "Counting over the whole video",
+      "question": "How many ducks swim across from left to right in this video?",
+      "answer": "5",
+      "accept": "5. The ducks going the other way don't count",
+      "guess": "About 1 in 8",
+      "details": {
+        "left_to_right": 5,
+        "right_to_left": 2
+      }
+    }
+  ]
+}

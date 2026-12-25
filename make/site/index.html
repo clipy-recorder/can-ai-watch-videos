@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Lantern Cafe</title>
+<style>
+*{box-sizing:border-box;margin:0}body{width:1280px;height:720px;overflow:hidden;font:17px/1.4 Inter,sans-serif;color:#2b2d42;background:#fcf6eb}
+nav{height:64px;display:flex;align-items:center;gap:34px;padding:0 48px;background:#fff;border-bottom:1px solid #e8dcc8}
+nav b{font-size:22px;margin-right:auto}nav a{cursor:pointer;padding:6px 2px}nav a.on{border-bottom:3px solid #a63e42}
+main{display:none;padding:34px 48px}main.on{display:block}h1{font-size:38px;margin-bottom:10px}h2{font-size:27px;margin-bottom:16px}
+.btn{display:inline-block;padding:13px 26px;border-radius:9px;border:2px solid #2c5448;margin-right:14px;font-weight:600}.dark{background:#2c5448;color:#fff}
+.grid{display:grid;gap:20px}.card{background:#fff;border:1px solid #e8dcc8;border-radius:12px;padding:18px}
+.card small{color:#6d6f84}.pic{height:96px;border-radius:8px;margin-bottom:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:15px}
+.price{float:right;font-weight:600}.field{background:#fff;border:1px solid #cfc3ae;border-radius:8px;height:44px;margin-top:4px}
+.row{display:flex;justify-content:space-between;background:#fff;border:1px solid #e8dcc8;border-radius:10px;padding:17px 22px;margin-bottom:12px}
+</style>
+<nav><b>Lantern Cafe</b><a data-p="home">Home</a><a data-p="menu">Menu</a><a data-p="booking">Book</a><a data-p="events">Events</a><a data-p="gifts">Gift cards</a><a data-p="contact">Contact</a></nav>
+<main id="home"><h1 id="hero">Slow mornings by the water</h1><p id="intro" style="font-size:20px;margin-bottom:22px">Breakfast, lunch and good coffee on the old harbor, every day but Monday.</p>
+<span class="btn dark" id="btn-book">Book a table</span><span class="btn" id="btn-menu">See the menu</span>
+<div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:44px">
+<div class="card" id="c-bread"><h2>Fresh bread daily</h2><p>Baked here from five in the morning. Take a loaf home.</p></div>
+<div class="card" id="c-dogs"><h2>Dogs welcome</h2><p>There's a water bowl by the door and a biscuit at the counter.</p></div>
+<div class="card" id="c-music"><h2>Live music</h2><p>Friday evenings on the terrace, from seven until late.</p></div></div>
+<p id="foot" style="margin-top:44px;color:#6d6f84">12 Harbor Street. Open 8 AM to 6 PM, late on Fridays.</p></main>
+<main id="menu"><h2 id="m-title">Our menu</h2><div class="grid" style="grid-template-columns:repeat(4,1fr)" id="dishes"></div><p id="m-note" style="margin-top:30px;color:#6d6f84">Tell us about allergies and we'll change the dish if we can.</p></main>
+<main id="booking"><h2 id="b-title">Book a table</h2><div class="grid" style="grid-template-columns:1fr 1fr;width:860px">
+<div id="f-name">Name<div class="field"></div></div><div id="f-email">Email<div class="field"></div></div><div id="f-phone">Phone<div class="field"></div></div><div id="f-guests">Guests<div class="field"></div></div>
+<div id="f-date">Date<div class="field"></div></div><div id="f-time">Time<div class="field"></div></div><div id="f-notes" style="grid-column:span 2">Notes<div class="field" style="height:80px"></div></div></div>
+<p style="margin-top:24px"><span class="btn dark" id="b-send">Send request</span></p></main>
+<main id="events"><h2 id="e-title">Coming up</h2><div id="rows"></div></main>
+<main id="gifts"><h2 id="g-title">Gift cards</h2><p id="g-intro" style="margin-bottom:22px">Sent by email, good for a year.</p><div class="grid" style="grid-template-columns:repeat(4,1fr)">
+<div class="card" id="g-25"><div class="pic" style="background:#4e70d6;height:180px">Seagull picture</div><h2>$25</h2><small>Coffee and cake for two</small></div>
+<div class="card" id="g-50"><div class="pic" style="background:#2c8c7a;height:180px">Lighthouse picture</div><h2>$50</h2><small>Breakfast for two</small></div>
+<div class="card" id="g-100"><div class="pic" style="background:#b87a4c;height:180px">Old rope picture</div><h2>$100</h2><small>A long lunch for two</small></div>
+<div class="card" id="g-200"><div class="pic" style="background:#8a5a9e;height:180px">Wave picture</div><h2>$200</h2><small>Dinner on the terrace</small></div></div></main>
+<main id="contact"><h2 id="k-title">Find us</h2><div style="display:flex;gap:40px"><div class="card" style="width:420px"><p id="k-address" style="padding:12px 0">12 Harbor Street</p><p id="k-email" style="padding:12px 0">hello@lantern.example</p><p id="k-phone" style="padding:12px 0">555 0142</p><p id="k-bus" style="padding:12px 0">Bus 4 stops outside</p></div><div id="hours" style="width:460px"></div></div></main>
+<script>
+const D=[["porridge","Porridge","6.50"],["eggs","Eggs on toast","8.00"],["pancakes","Pancakes","9.50"],["soup","Fish soup","11.00"],["crab","Crab roll","14.50"],["salad","Garden salad","10.00"],["tart","Lemon tart","5.50"],["cake","Chocolate cake","6.00"]];
+const C=["#b87a4c","#d6a24e","#c98a3a","#4e8a9e","#c25e4e","#6a9e58","#d6b83e","#6e4a3a"];
+dishes.innerHTML=D.map((d,i)=>`<div class="card" id="d-${d[0]}"><div class="pic" style="background:${C[i]}"></div><span class="price">$${d[2]}</span>${d[1]}</div>`).join("");
+rows.innerHTML=[["jazz","Jazz on the terrace","Friday, 7 PM"],["bread","Bread class","Saturday, 10 AM"],["paint","Kids' painting","Sunday, 2 PM"],["wine","Wine tasting","Wednesday, 6 PM"],["quiz","Quiz night","Thursday, 8 PM"]].map(r=>`<div class="row" id="e-${r[0]}"><b>${r[1]}</b><span>${r[2]}</span></div>`).join("");
+hours.innerHTML=["Monday|Closed","Tuesday|8 AM to 6 PM","Wednesday|8 AM to 6 PM","Thursday|8 AM to 6 PM","Friday|8 AM to 11 PM","Saturday|8 AM to 6 PM","Sunday|9 AM to 4 PM"].map(h=>{let[a,b]=h.split("|");return`<div class="row" style="padding:11px 20px;margin-bottom:7px" id="h-${a.toLowerCase()}"><b>${a}</b><span>${b}</span></div>`}).join("");
+function show(p){document.querySelectorAll("main,nav a").forEach(e=>e.classList.toggle("on",e.id===p||e.dataset.p===p))}
+document.querySelectorAll("nav a").forEach(a=>{a.id="nav-"+a.dataset.p;a.onclick=()=>show(a.dataset.p)});show("home");
+</script></html>
